@@ -6,7 +6,7 @@ type Props = {}
 const Landing = (props: Props) => {
 
     const [text, setText] = useTypewriter({
-        words:['Frontend', 'Backend','Software'],
+        words:['Learning Experience','Frontend', 'Backend','Software'],
         loop: true,
         delaySpeed:1500,
     })
