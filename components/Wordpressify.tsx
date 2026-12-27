@@ -14,14 +14,14 @@ const Wordpressify = (props: Props) => {
         <div className="w-1/2 h-full flex-1/3 flex justify-center items-center ">
          <img src="/storyline.png"  alt='articulate' className='w-[120px] h-[120px] lg:w-[190px] lg:h-[190px] xl:w-[200px] xl:h-[200px] hover:cursor-pointer rotate hover:scale-y-2'  />
 
-        </a>
+        </div>
         {/* <h2>Hello wordpress</h2> */}
         <div className="w-1/2 flex-3/4 h-full flex flex-col justify-center text-left items-left">
             <h5 className='text-[#263241] text-xl md:text-3xl hover:cursor-pointer'  >Click here to view my course made with Articulate 360 <strong>STORYLINE 360</strong>.</h5>
 
         </div>
 
-    </div>
+    </a>
     </div>
 
   )
